@@ -11,7 +11,7 @@ public class HelloWorld {
  public static void main(String[] args) {
      System.out.println("코린이가 코딩을 다시 시작합니다 ..");	 
      System.out.println("잘해보자");
-    System.out.println("포기하지말자  ");
+    System.out.println("넌 할수있어   ");
  }
 }
 ```
