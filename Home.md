@@ -3,4 +3,12 @@
 
 # 리스트 1 
 # 리스트 2 
+
 > 여기는 인용문입니다.
+
+ public static void main(String[] args) {
+     System.out.println("코린이가 코딩을 다시 시작합니다 ..");	 
+     System.out.println("배고파요");
+    System.out.println("오늘 점심 뭐먹죠 ?");
+ }
+}
